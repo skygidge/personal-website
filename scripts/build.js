@@ -39,8 +39,8 @@ const url = (s) => {
 
 // ---- per-page SEO config ----
 const META = {
-  "index.html": { path: "/", title: "Sky Thomas Gidge — Video Editor, Journalist & AI Toolmaker",
-    desc: "Sky Thomas Gidge is a video editor and journalist between Shenzhen and Los Angeles who also builds useful AI tools — a pre-publish compliance checker, autonomous story finders, a bilingual newsletter for creative teams about new AI tools. Night photography and investigative writing." },
+  "index.html": { path: "/", title: "Sky Thomas Gidge — Creative Technologist & Video Producer",
+    desc: "Sky Gidge builds AI tools for video production in Shenzhen and Los Angeles. Explore his work in Premiere Pro, footage logging and automated creator research." },
   "writing.html": { path: "/writing.html", title: "Writing — Sky Thomas Gidge",
     desc: "Journalism by Sky Thomas Gidge — features, investigations, breaking news and street portraits from Shenzhen, published in Shenzhen Daily and That's Magazines, 2015–2018." },
   "photography.html": { path: "/photography.html", title: "Photography — Sky Thomas Gidge",
@@ -81,10 +81,16 @@ function siteJsonLd() {
     "@graph": [
       { "@type": "Person", "@id": SITE + "/#person",
         name: id.name, url: SITE + "/", image: SITE + "/uploads/sky-thomas-gidge-portrait.jpg",
-        jobTitle: "Video Editor, Journalist & AI Toolmaker",
+        alternateName: "Sky Gidge",
+        jobTitle: ["Creative Technologist", "Video Producer", "Video Editor"],
+        knowsAbout: ["Applied AI for video production", "Post-production automation", "Adobe Premiere Pro", "Claude", "Python", "Photography", "Journalism"],
         description: id.bio,
         email: "mailto:" + id.email,
         sameAs: socialUrls() },
+      { "@type": "ProfilePage", "@id": SITE + "/#profile",
+        url: SITE + "/", name: META["index.html"].title,
+        mainEntity: { "@id": SITE + "/#person" },
+        isPartOf: { "@id": SITE + "/#website" } },
       { "@type": "WebSite", "@id": SITE + "/#website",
         url: SITE + "/", name: id.name,
         publisher: { "@id": SITE + "/#person" } }
