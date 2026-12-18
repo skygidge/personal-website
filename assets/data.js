@@ -439,7 +439,7 @@ window.SKY = (function () {
   ];
 
   const ethos = "Claude is a collaborator, not the last word. Every assumption gets traced back to the source before it's actioned — if the logic doesn't hold up in the material, the suggestion doesn't move forward.";
-  const introLine = "I'm a video editor and photographer. Sometimes a journalist. Lately, against my better judgement, a builder of AI tools and a newsletter about them.";
+  const introLine = "I produce videos and build AI tools for editors. On one project, I used Claude to cut a day of footage logging to about an hour.";
 
   // Cloudflare Web Analytics. Paste the beacon token from the Cloudflare
   // dashboard (Analytics & Logs → Web Analytics → your site → snippet's
@@ -459,7 +459,7 @@ window.SKY = (function () {
       instagram: "https://www.instagram.com/skythomasgidge",
       twitter: "https://x.com/SkyThomasGidge"
     },
-    bio: "Video editor, photographer, journalist, and AI toolmaker working between Shenzhen and Los Angeles. Night photography and street work from South China. Brand video for Insta360 and DJI. Investigative reporting for That's Magazines. And a growing kit of AI tools that actually reduce the work.",
+    bio: "Sky Gidge is a creative technologist, video producer and editor working between Shenzhen and Los Angeles. His work includes brand video for Insta360 and DJI, AI tools for post-production, street photography and investigative journalism.",
     clients: ["Insta360", "DJI", "Whiskey Bottle Co."]
   };
 
